@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Validación Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="card">
+        <h2>Registro de Usuario</h2>
+        <form id="formRegistro" novalidate>
+            <label>Nombre: <input type="text" name="nombre" id="nombre" required minlength="3"></label>
+            <small class="error" data-error-for="nombre"></small>
+
+            <label>Email: <input type="email" name="email" id="email" required></label>
+            <small class="error" data-error-for="email"></small>
+
+            <label>Teléfono: <input type="tel" name="telefono" id="telefono" required pattern="\d{10}"></label>
+            <small class="error" data-error-for="telefono"></small>
+
+            <label>Password: <input type="password" name="password" id="password" required></label>
+            <small class="error" data-error-for="password"></small>
+
+            <label>Confirmar: <input type="password" name="password2" id="password2" required></label>
+            <small class="error" data-error-for="password2"></small>
+
+            <label><input type="checkbox" name="terminos" id="terminos"> Acepto términos</label>
+            <small class="error" data-error-for="terminos"></small>
+
+            <div style="display:none"><input name="website" id="website"></div>
+
+            <div class="captcha-box">
+                <span id="pregunta"></span>
+                <input type="number" id="captcha" placeholder="Resultado">
+            </div>
+            <small class="error" data-error-for="captcha"></small>
+
+            <button type="submit" id="btn">Registrar</button>
+            <div id="status"></div>
+        </form>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

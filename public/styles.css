@@ -1,0 +1,8 @@
+body { font-family: sans-serif; background: #eef; display: flex; justify-content: center; padding: 20px; }
+.card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 350px; }
+label { display: block; margin-top: 10px; font-weight: bold; }
+input { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 5px; }
+.error { color: red; font-size: 12px; height: 15px; display: block; }
+.captcha-box { background: #eee; padding: 10px; margin-top: 10px; border-radius: 5px; display: flex; gap: 10px; align-items: center; }
+button { width: 100%; margin-top: 20px; padding: 10px; background: #28a745; color: white; border: none; cursor: pointer; border-radius: 5px; }
+#status { margin-top: 15px; text-align: center; font-weight: bold; }
